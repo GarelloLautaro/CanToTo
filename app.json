@@ -1,0 +1,46 @@
+{
+  "expo": {
+    "name": "CanToTo",
+    "slug": "cantoto",
+    "version": "1.0.0",
+    "scheme": "cantoto",
+    "orientation": "portrait",
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash-icon.png",
+          "resizeMode": "contain",
+          "backgroundColor": "#CC1A1A"
+        }
+      ]
+    ],
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.cantoto.app"
+    },
+    "android": {
+      "package": "com.cantoto.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#CC1A1A",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "d535f320-c705-4b53-a42e-04a986b7452b"
+      }
+    },
+    "owner": "gareldo"
+  }
+}
